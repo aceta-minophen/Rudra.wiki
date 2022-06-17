@@ -1,8 +1,8 @@
 <img src="https://github.com/aceta-minophen/Rudra/blob/website/Website/public/Rudra.svg" align="right" width="200">
-
+# Rudra
 A smart healthcare assistant robot intended for home and hospital use.
 
-# 🖲️ Human Following and Tracking
+## 🖲️ Human Following and Tracking
 > Rudra is intended to follow the designated human around in-toe to take care of them and always be en garde for obstacles that the human might run into. This also gives Rudra the ability to assist the visually impaired and helps them navigate their surroundings safely without the need for anyone else. 
 
 Following the human is one of the key features of Rudra and requires implementation of **Indoor Positioning System (IPS)**. While **GPS** is a sound option when walking outside, it is not possible to utilize it in the house or a hospital floor.
@@ -20,7 +20,7 @@ Following the human is one of the key features of Rudra and requires implementat
 
 > Implementation here: https://github.com/aceta-minophen/Rudra/blob/tracking/Tracking/README.md
 
-# 🏋️‍♀️ Fitness Tracking
+## 🏋️‍♀️ Fitness Tracking
 > Rudra will be able to access data the fitness data from smartwatch and also be able to remind the human about drinking water on regular intervals (ensure that water is being drunk by logging in activity using camera). Reminders for specific medicine timings and food timings can also be set. Rudra will also be able to track the amount of calories being consumed with the specific food and compare it with the ideal amount to give suggestions on what to consume next to maintain good health.
 
 Speech recognition and processing needs to be done for implementing this.
@@ -34,7 +34,7 @@ Speech recognition and processing needs to be done for implementing this.
 3. Fall detection using computer vision to send alert if fatal fall is detected
 4. Obtaining heart rate,etc data from trackers -- _redundant and difficult to implement_
 
-# 🗣️ Voice Assistant
+## 🗣️ Voice Assistant
 > A key feature of Rudra is to be a constant companion in sickness and in health. Talking and cheering up humans is what Rudra is built for.
 
 Smart AI is required to implement this feature so that Rudra can detect facial expressions and understand emotions, then decide what to say accordingly.
@@ -50,7 +50,7 @@ Smart AI is required to implement this feature so that Rudra can detect facial e
 5. Ask Rudra to send messages to or video/voice call people (integration with Rudra companion app, or maybe some other wide-use app like Whatsapp if possible)
 6. Ask Rudra to send urgent alerts in case feeling unwell
 
-# 📱 Companion App
+## 📱 Companion App
 > One app to rule them all.
 
 Rudra Companion App will be extremely crucial in the initial setup of the robot. Then, most of the data transfer will also be accomplished using this app.
